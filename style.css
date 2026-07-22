@@ -1,3 +1,44 @@
-p {
-    color: blue;
+body {
+    background-color: beige;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.topo {
+    height: 15vh;
+    background-color: darkgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid gray;
+}
+
+.topo h1 {
+    font-family: Georgia, serif;
+    margin: 0;
+    font-size: 100px;
+}
+
+#caixa-pesquisa {
+    font-size: x-large;
+    height: 30px;
+    width: 300px;
+    padding: 10px;
+    margin-top: 25px;
+    margin-left: 20px;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid darkgray;
+    border-radius: 6px;
+}
+
+#caixa-pesquisa::placeholder {
+    color: gray;
+    font-size: 16px;
+    font-style: italic;
+}
+
+.lupa {
+    font-size: 22px;
+    cursor: pointer;
 }
