@@ -1,2 +1,2 @@
 # biblioteca
-projeto para estudo de MySQL e git e github
+projeto para estudo de MySQL, Git, Github, JavaScript, HTML e CSS.
