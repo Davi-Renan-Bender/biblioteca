@@ -26,51 +26,161 @@ body {
   border-bottom: 2px solid darkgray;
 }
 
-.campo-pesquisa {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-#caixa-pesquisa {
-  font-size: x-large;
-  height: 30px;
-  width: 300px;
-  padding: 10px;
-  margin: 15px 0 15px 20px;
-  border: 1px solid burlywood;
-  border-radius: 6px;
-}
+/* =========================
+   ÁREA DOS LIVROS
+========================= */
 
-#caixa-pesquisa::placeholder {
-  color: gray;
-  font-size: 16px;
-  font-style: italic;
-}
-
-.lupa {
-  font-size: 22px;
-  cursor: pointer;
-}
 .livros-card {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+  padding: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
 }
+
+/* =========================
+   CARD DO LIVRO
+========================= */
 
 .card {
-  background-color: white;
-  width: 250px;
-  padding: 20px;
-  border-radius: 10px;
-  border: 2px solid darkgray;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+
+  border: 1px solid rgba(0, 0, 0, 0.08);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
-.card h2 {
+.card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   CAPA DO LIVRO
+========================= */
+
+.card-imagem {
+  width: 100%;
+  height: 340px;
+
+  object-fit: cover;
+
+  background-color: #eeeeee;
+
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-imagem {
+  transform: scale(1.03);
+}
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+.card-conteudo {
+  display: flex;
+  flex-direction: column;
+
+  padding: 22px;
+
+  flex: 1;
+}
+
+.card-titulo {
   font-family: Georgia, serif;
-  margin-top: 0;
+
+  font-size: 24px;
+
+  color: #222;
+
+  margin: 0 0 12px;
+
+  line-height: 1.2;
 }
 
-.card p {
-  font-size: 18px;
+.card-autor,
+.card-categoria,
+.card-ano {
+  color: #666;
+
+  font-size: 15px;
+
+  margin: 5px 0;
+}
+
+/* =========================
+   STATUS
+========================= */
+
+.card-disponibilidade {
+  margin-top: auto;
+
+  width: fit-content;
+
+  padding: 7px 14px;
+
+  border-radius: 50px;
+
+  font-size: 14px;
+
+  font-weight: bold;
+}
+
+.disponivel {
+  background-color: #dcfce7;
+
+  color: #166534;
+}
+
+.indisponivel {
+  background-color: #fee2e2;
+
+  color: #991b1b;
+}
+
+/* =========================
+   MENSAGEM DA LISTA
+========================= */
+
+.mensagem-lista {
+  grid-column: 1 / -1;
+
+  text-align: center;
+
+  font-size: 20px;
+
+  color: #555;
+
+  padding: 40px;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 600px) {
+  .livros-card {
+    padding: 20px;
+
+    gap: 20px;
+  }
+
+  .card-imagem {
+    height: 280px;
+  }
+
+  .card-titulo {
+    font-size: 21px;
+  }
 }
