@@ -1,52 +1,52 @@
 body {
-    background-color: beige;
-    min-height: 100vh;
-    margin: 0;
+  background-color: beige;
+  min-height: 100vh;
+  margin: 0;
 }
 
 .topo {
-    height: 15vh;
-    background-color: darkgray;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border: 2px solid gray;
+  height: 15vh;
+  background-color: darkgray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid gray;
 }
 
 .topo h1 {
-    font-family: Georgia, serif;
-    margin: 0;
-    font-size: 100px;
+  font-family: Georgia, serif;
+  margin: 0;
+  font-size: 100px;
 }
 
 .submenu {
-    height: 60px;
-    width: 100%;
-    background-color: burlywood;
-    border-bottom: 2px solid darkgray;
+  height: 60px;
+  width: 100%;
+  background-color: burlywood;
+  border-bottom: 2px solid darkgray;
 }
 
 #caixa-pesquisa {
-    font-size: x-large;
-    height: 30px;
-    width: 300px;
-    padding: 10px;
-    margin-top: 15px;
-    margin-bottom: 15px;
-    margin-left: 20px;
-    align-items: center;
-    gap: 8px;
-    border: 1px solid burlywood;
-    border-radius: 6px;
+  font-size: x-large;
+  height: 30px;
+  width: 300px;
+  padding: 10px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  margin-left: 20px;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid burlywood;
+  border-radius: 6px;
 }
 
 #caixa-pesquisa::placeholder {
-    color: gray;
-    font-size: 16px;
-    font-style: italic;
+  color: gray;
+  font-size: 16px;
+  font-style: italic;
 }
 
 .lupa {
-    font-size: 22px;
-    cursor: pointer;
+  font-size: 22px;
+  cursor: pointer;
 }
