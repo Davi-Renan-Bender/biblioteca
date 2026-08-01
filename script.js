@@ -19,7 +19,6 @@ const livrosLocais = [
     anoPublicacao: 1937,
     disponivel: true,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem:
       "https://livrariascuritiba.vteximg.com.br/arquivos/ids/1916508-1000-1000/LV449170.jpg",
   },
@@ -31,7 +30,6 @@ const livrosLocais = [
     anoPublicacao: 1949,
     disponivel: true,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem: "https://plenitudedistribuidora.com.br/cdn/shop/files/274637-9.jpg",
   },
   {
@@ -42,7 +40,6 @@ const livrosLocais = [
     anoPublicacao: 1899,
     disponivel: false,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem:
       "https://cdn.awsli.com.br/2500x2500/2873/2873876/produto/399737969/9081d9a5d6035e744769a25dd709354e-6m22tmcx8r.jpg",
   },
@@ -54,7 +51,6 @@ const livrosLocais = [
     anoPublicacao: 1943,
     disponivel: true,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem:
       "https://livrariascuritiba.vteximg.com.br/arquivos/ids/2197294-1000-1000/LV526509.jpg",
   },
@@ -66,7 +62,6 @@ const livrosLocais = [
     anoPublicacao: 1997,
     disponivel: true,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem:
       "https://rocco.com.br/wp-content/uploads/2023/03/9786555321234_vi_02.jpg",
   },
@@ -78,7 +73,6 @@ const livrosLocais = [
     anoPublicacao: 1945,
     disponivel: false,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem:
       "https://cdn.awsli.com.br/800x800/2088/2088593/produto/232854566/a-reolucaobichoscd-vliagsqrdx.jpg",
   },
@@ -90,7 +84,6 @@ const livrosLocais = [
     anoPublicacao: 1954,
     disponivel: true,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem:
       "https://cdn.dooca.store/81243/products/8ukulemkofhd5rmngtgrruucjyp8ynkdybwq_640x640+fill_ffffff.jpg",
   },
@@ -102,7 +95,6 @@ const livrosLocais = [
     anoPublicacao: 2005,
     disponivel: true,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem:
       "https://m.media-amazon.com/images/I/61JenSx3wKL._AC_UF1000,1000_QL80_.jpg",
   },
@@ -114,7 +106,6 @@ const livrosLocais = [
     anoPublicacao: 1937,
     disponivel: false,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem: "https://i.zst.com.br/thumbs/12/1e/17/1455678181.jpg",
   },
   {
@@ -125,7 +116,6 @@ const livrosLocais = [
     anoPublicacao: 1881,
     disponivel: true,
 
-    // TROQUE SOMENTE O CAMINHO DA IMAGEM:
     imagem:
       "https://cdn.awsli.com.br/1304/1304678/produto/149023674/b5460e1824.jpg",
   },
